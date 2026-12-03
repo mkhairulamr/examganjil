@@ -1,0 +1,6 @@
+{
+  "name": "Portal Nilai Ujian SMP — Informatika & Web Programming",
+  "description": "Sistem informasi pengumuman nilai ujian siswa SMP (Kelas 7, 8, dan 9) untuk mata pelajaran Informatika dan Web Programming dengan privasi data terjaga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
